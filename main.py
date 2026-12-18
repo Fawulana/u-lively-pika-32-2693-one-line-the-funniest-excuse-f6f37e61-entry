@@ -7,9 +7,9 @@ output filesystem is tolerated silently so the program always exits 0.
 import os
 
 ENTRY = (
-    "ExcuseCraft tailors boss-proof late excuses to your boss's mood "
-    "in one tap: 'My alarm clock filed for divorce and took the "
-    "snooze button.' Download free!"
+    "ExcuseCraft crafts boss-proof late excuses tuned to boss mood, "
+    "traffic, and snooze history: 'My alarm unionized and demanded "
+    "weekends off.' Download free!"
 )
 
 
